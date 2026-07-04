@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <meta name="format-detection" content="telephone=no">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <title>2026中考体育提分特训营 | 满分教练团队</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ==================== 模块1：Banner 头部 ==================== -->
+    <header class="hero-banner" id="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <span class="hero-badge">🔥 2026届中考专训</span>
+            <h1 class="hero-title">中考体育<span class="highlight">提分特训营</span></h1>
+            <p class="hero-subtitle">资深教练团队 · 上门教学 · 精准提分</p>
+            <div class="hero-stats">
+                <div class="hero-stat-item">
+                    <span class="hero-stat-num">98%</span>
+                    <span class="hero-stat-label">满分率</span>
+                </div>
+                <div class="hero-stat-item">
+                    <span class="hero-stat-num">3000+</span>
+                    <span class="hero-stat-label">累计课时</span>
+                </div>
+                <div class="hero-stat-item">
+                    <span class="hero-stat-num">15分</span>
+                    <span class="hero-stat-label">平均提分</span>
+                </div>
+            </div>
+            <a href="#appointment" class="btn-cta hero-cta">📋 立即预约测评</a>
+        </div>
+        <div class="hero-wave">
+            <svg viewBox="0 0 1440 100" preserveAspectRatio="none">
+                <path d="M0,40 C360,100 720,0 1080,60 C1260,90 1380,30 1440,50 L1440,100 L0,100 Z" fill="#ffffff"/>
+            </svg>
+        </div>
+    </header>
+
+    <!-- ==================== 模块2：教练团队介绍 ==================== -->
+    <section class="coach-section" id="coaches">
+        <div class="section-header">
+            <span class="section-tag">👨‍🏫 师资力量</span>
+            <h2 class="section-title">满分教练团队</h2>
+            <p class="section-desc">专业体育院校毕业 · 国家运动员资质 · 平均5-8年中考带训经验</p>
+        </div>
+
+        <div class="coach-cards">
+            <!-- 资深教练团队 -->
+            <div class="coach-card">
+                <div class="coach-avatar coach-avatar-principal">团</div>
+                <h3 class="coach-name">资深教练团队</h3>
+                <p class="coach-role">🏫 专业教学组</p>
+                <ul class="coach-features">
+                    <li>教练团队均毕业于专业体育院校</li>
+                    <li>持国家运动员等级证书</li>
+                    <li>平均5-8年中考体育带训经验</li>
+                    <li>采用"分项精准训练体系"</li>
+                    <li>累计带出满分学员2000+，平均提分15分以上</li>
+                </ul>
+            </div>
+
+            <!-- 教学特色 -->
+            <div class="coach-card">
+                <div class="coach-avatar coach-avatar-head">训</div>
+                <h3 class="coach-name">教学特色</h3>
+                <p class="coach-role">🏅 上门教学 · 精准提分</p>
+                <ul class="coach-features">
+                    <li>一对一私教 + 3人小班课，两种模式灵活选择</li>
+                    <li>科学体测分析，定制专属方案</li>
+                    <li>实时数据跟踪，每周进步可见</li>
+                    <li>学员满分率高达 98%</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- 数据卡片 -->
+        <div class="data-cards">
+            <div class="data-card">
+                <div class="data-card-icon">📚</div>
+                <div class="data-card-value">3000<span class="data-unit">+</span></div>
+                <div class="data-card-label">累计课时数</div>
+            </div>
+            <div class="data-card">
+                <div class="data-card-icon">🎯</div>
+                <div class="data-card-value">98<span class="data-unit">%</span></div>
+                <div class="data-card-label">满分转化率</div>
+            </div>
+            <div class="data-card data-card-accent">
+                <div class="data-card-icon">⭐</div>
+                <div class="data-card-value">4.9<span class="data-unit">分</span></div>
+                <div class="data-card-label">家长好评率</div>
+            </div>
+            <div class="data-card">
+                <div class="data-card-icon">🏆</div>
+                <div class="data-card-value">2000<span class="data-unit">+</span></div>
+                <div class="data-card-label">满分毕业学员</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 模块3：中考体育成绩自评测算工具 ==================== -->
+    <section class="calculator-section" id="calculator">
+        <div class="section-header">
+            <span class="section-tag">📊 核心工具</span>
+            <h2 class="section-title">中考体育成绩<span class="highlight">自评测算</span></h2>
+            <p class="section-desc">输入当前成绩，一键预估中考体育得分与提分空间</p>
+        </div>
+
+        <div class="calculator-card">
+            <form id="calcForm" class="calc-form" onsubmit="return false;">
+                <!-- 基本信息 -->
+                <div class="calc-row">
+                    <div class="calc-field">
+                        <label class="calc-label">👤 孩子性别</label>
+                        <div class="radio-group">
+                            <label class="radio-item">
+                                <input type="radio" name="gender" value="male" checked>
+                                <span class="radio-btn">🙋‍♂️ 男生</span>
+                            </label>
+                            <label class="radio-item">
+                                <input type="radio" name="gender" value="female">
+                                <span class="radio-btn">🙋‍♀️ 女生</span>
+                            </label>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ===== 项目1：耐力/心肺功能 ===== -->
+                <div class="calc-section-title">🏊 项目一：耐力 / 心肺功能（自选一项，满分100分）</div>
+                <div class="radio-group calc-event-radios">
+                    <label class="radio-item">
+                        <input type="radio" name="event1" value="run" checked>
+                        <span class="radio-btn"><span id="runLabel">1000米跑</span></span>
+                    </label>
+                    <label class="radio-item">
+                        <input type="radio" name="event1" value="swim">
+                        <span class="radio-btn">200米游泳</span>
+                    </label>
+                    <label class="radio-item">
+                        <input type="radio" name="event1" value="rope">
+                        <span class="radio-btn">🪢 4分钟跳绳</span>
+                    </label>
+                </div>
+                <div id="runInput" class="calc-time-inputs">
+                    <label class="calc-label" style="display:block; margin-bottom:6px;">成绩 (分'秒")</label>
+                    <input type="number" class="calc-input calc-time" id="runMin" placeholder="分" min="0" max="10" value="4">
+                    <span class="time-sep">'</span>
+                    <input type="number" class="calc-input calc-time" id="runSec" placeholder="秒" min="0" max="59" value="30">
+                    <span class="time-sep">"</span>
+                </div>
+                <div id="swimInput" class="calc-time-inputs" style="display:none;">
+                    <label class="calc-label" style="display:block; margin-bottom:6px;">成绩 (分'秒")</label>
+                    <input type="number" class="calc-input calc-time" id="swimMin" placeholder="分" min="0" max="10" value="5">
+                    <span class="time-sep">'</span>
+                    <input type="number" class="calc-input calc-time" id="swimSec" placeholder="秒" min="0" max="59" value="0">
+                    <span class="time-sep">"</span>
+                </div>
+                <div id="ropeInput" class="calc-field" style="display:none;">
+                    <label class="calc-label">4分钟跳绳 (个)</label>
+                    <input type="number" class="calc-input" id="ropeVal" placeholder="例: 400" min="0" max="500">
+                </div>
+
+                <!-- ===== 项目2：速度/爆发力 ===== -->
+                <div class="calc-section-title">💨 项目二：速度 / 爆发力（自选一项，满分100分）</div>
+                <div class="radio-group calc-event-radios">
+                    <label class="radio-item">
+                        <input type="radio" name="event2" value="longJump" checked>
+                        <span class="radio-btn">立定跳远</span>
+                    </label>
+                    <label class="radio-item">
+                        <input type="radio" name="event2" value="sprint50">
+                        <span class="radio-btn">50米跑</span>
+                    </label>
+                </div>
+                <div id="longJumpInput" class="calc-field">
+                    <label class="calc-label">立定跳远 (厘米)</label>
+                    <input type="number" class="calc-input" id="longJumpVal" placeholder="例: 200" min="100" max="300">
+                </div>
+                <div id="sprint50Input" class="calc-field" style="display:none;">
+                    <label class="calc-label">50米跑 (秒)</label>
+                    <input type="number" class="calc-input" id="sprint50Val" placeholder="例: 7.5" min="5" max="15" step="0.1">
+                </div>
+
+                <!-- ===== 项目3：力量 ===== -->
+                <div class="calc-section-title">💪 项目三：力量（自选一项，满分100分）</div>
+                <div class="radio-group calc-event-radios">
+                    <label class="radio-item" id="pullupOpt">
+                        <input type="radio" name="event3" value="pullup" checked>
+                        <span class="radio-btn">引体向上</span>
+                    </label>
+                    <label class="radio-item" id="situpsOpt" style="display:none;">
+                        <input type="radio" name="event3" value="situps">
+                        <span class="radio-btn">1分钟仰卧起坐</span>
+                    </label>
+                    <label class="radio-item">
+                        <input type="radio" name="event3" value="shotput">
+                        <span class="radio-btn">前掷实心球</span>
+                    </label>
+                </div>
+                <div id="pullupInput" class="calc-field">
+                    <label class="calc-label">引体向上 (次)</label>
+                    <input type="number" class="calc-input" id="strengthVal" placeholder="例: 8" min="0" max="30">
+                </div>
+                <div id="situpsInput" class="calc-field" style="display:none;">
+                    <label class="calc-label">1分钟仰卧起坐 (次)</label>
+                    <input type="number" class="calc-input" id="strengthVal" placeholder="例: 40" min="0" max="60">
+                </div>
+                <div id="shotputInput" class="calc-field" style="display:none;">
+                    <label class="calc-label">前掷实心球 (米)</label>
+                    <input type="number" class="calc-input" id="shotputVal" placeholder="例: 8.0" min="0" max="20" step="0.1">
+                </div>
+
+                <!-- ===== 项目4：技能 ===== -->
+                <div class="calc-section-title">🏐 项目四：球类技能（自选一项，满分100分）</div>
+                <div class="radio-group calc-event-radios">
+                    <label class="radio-item">
+                        <input type="radio" name="event4" value="basketball" checked>
+                        <span class="radio-btn">🏀 篮球技能</span>
+                    </label>
+                    <label class="radio-item">
+                        <input type="radio" name="event4" value="volleyball">
+                        <span class="radio-btn">🏐 排球技能</span>
+                    </label>
+                    <label class="radio-item">
+                        <input type="radio" name="event4" value="football">
+                        <span class="radio-btn">⚽ 足球技能</span>
+                    </label>
+                </div>
+                <!-- 篮球子项 -->
+                <div id="bbInput">
+                    <div class="radio-group calc-event-radios" style="margin-bottom:8px;">
+                        <label class="radio-item radio-item-sm">
+                            <input type="radio" name="bbSub" value="bbFull" checked>
+                            <span class="radio-btn">全场运球</span>
+                        </label>
+                        <label class="radio-item radio-item-sm">
+                            <input type="radio" name="bbSub" value="bbHalf">
+                            <span class="radio-btn">半场运球上篮</span>
+                        </label>
+                    </div>
+                    <div id="bbFullInput" class="calc-field">
+                        <label class="calc-label">篮球全场运球 (秒)</label>
+                        <input type="number" class="calc-input" id="bbVal" placeholder="例: 15" min="5" max="50" step="0.1">
+                    </div>
+                    <div id="bbHalfInput" class="calc-field" style="display:none;">
+                        <label class="calc-label">篮球半场运球上篮 (秒)</label>
+                        <input type="number" class="calc-input" id="bbVal" placeholder="例: 25" min="5" max="80" step="0.1">
+                    </div>
+                </div>
+                <div id="vbInput" class="calc-field" style="display:none;">
+                    <label class="calc-label">排球垫球 (次)</label>
+                    <input type="number" class="calc-input" id="vbVal" placeholder="例: 35" min="0" max="60">
+                </div>
+                <div id="fbInput" class="calc-field" style="display:none;">
+                    <label class="calc-label">足球运球 (秒)</label>
+                    <input type="number" class="calc-input" id="fbVal" placeholder="例: 12" min="3" max="30" step="0.1">
+                </div>
+
+                <button type="button" class="btn-cta btn-calc" onclick="calculateScore()">
+                    🔍 立即测算统一考试得分
+                </button>
+            </form>
+
+            <!-- 结果展示区 -->
+            <div class="calc-result" id="calcResult" style="display:none;">
+                <div class="result-header">📋 统一考试测算结果</div>
+                <div class="result-row">
+                    <div class="result-item result-estimate">
+                        <span class="result-label">统一考试预估得分</span>
+                        <span class="result-value" id="resultTotal">--</span>
+                        <span class="result-unit">/ 30分</span>
+                    </div>
+                    <div class="result-item result-room">
+                        <span class="result-label">🎯 提分空间</span>
+                        <span class="result-value" id="resultGap">--</span>
+                        <span class="result-unit">分</span>
+                    </div>
+                </div>
+                <div class="result-note" style="font-size:0.82rem;color:#999;text-align:center;margin-bottom:12px;">
+                    各项目满分100分，折算公式：(项目1+项目2+项目3+项目4) ÷ 4 × 30%
+                </div>
+                <div class="result-detail" id="resultDetail"></div>
+                <div class="result-advice" id="resultAdvice"></div>
+                <button class="btn-cta btn-result-cta" onclick="scrollToAppointment()">
+                    📋 预约免费试训，冲击满分
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 模块4：案例展示区 ==================== -->
+    <section class="cases-section" id="cases">
+        <div class="section-header">
+            <span class="section-tag">🌟 真实案例</span>
+            <h2 class="section-title">提分看得见</h2>
+            <p class="section-desc">以下是经脱敏处理的真实学员案例（数据可查）</p>
+        </div>
+
+        <div class="carousel-container">
+            <div class="carousel-track" id="carouselTrack">
+                <!-- 案例1 -->
+                <div class="case-card">
+                    <div class="case-badge">🏆 提分王</div>
+                    <div class="case-header">
+                        <div class="case-avatar case-avatar-1">张</div>
+                        <div class="case-info">
+                            <h3 class="case-name">张同学</h3>
+                            <span class="case-grade">初三 · 男生</span>
+                        </div>
+                    </div>
+                    <div class="case-body">
+                        <div class="case-item">
+                            <span class="case-label">🏐 排球垫球</span>
+                            <span class="case-before">训练前：38秒 28个</span>
+                            <span class="case-arrow">→</span>
+                            <span class="case-after">训练后：<strong>40秒 47个</strong></span>
+                        </div>
+                        <div class="case-item">
+                            <span class="case-label">🏃 1000米跑</span>
+                            <span class="case-before">训练前：5分10秒</span>
+                            <span class="case-arrow">→</span>
+                            <span class="case-after">训练后：<strong>4分30秒</strong> <em>(-40秒)</em></span>
+                        </div>
+                        <div class="case-item case-summary">
+                            <span>📈 总分从 <strong>38分</strong> 提升至 <strong>56分</strong>，提分 <strong class="highlight-text">+18分</strong></span>
+                        </div>
+                    </div>
+                    <div class="case-footer">训练周期：3个月 · 每周2次</div>
+                </div>
+
+                <!-- 案例2 -->
+                <div class="case-card">
+                    <div class="case-badge">⭐ 满分学员</div>
+                    <div class="case-header">
+                        <div class="case-avatar case-avatar-2">李</div>
+                        <div class="case-info">
+                            <h3 class="case-name">李同学</h3>
+                            <span class="case-grade">初三 · 女生</span>
+                        </div>
+                    </div>
+                    <div class="case-body">
+                        <div class="case-item">
+                            <span class="case-label">🪢 跳绳</span>
+                            <span class="case-before">训练前：1分钟 120个</span>
+                            <span class="case-arrow">→</span>
+                            <span class="case-after">训练后：<strong>1分钟 172个</strong></span>
+                        </div>
+                        <div class="case-item">
+                            <span class="case-label">🏃‍♀️ 800米跑</span>
+                            <span class="case-before">训练前：4分05秒</span>
+                            <span class="case-arrow">→</span>
+                            <span class="case-after">训练后：<strong>3分20秒</strong> <em>(-45秒)</em></span>
+                        </div>
+                        <div class="case-item case-summary">
+                            <span>📈 总分从 <strong>42分</strong> 提升至 <strong>60分</strong>（满分），提分 <strong class="highlight-text">+18分</strong></span>
+                        </div>
+                    </div>
+                    <div class="case-footer">训练周期：4个月 · 每周2次</div>
+                </div>
+
+                <!-- 案例3 -->
+                <div class="case-card">
+                    <div class="case-badge">🔥 突破瓶颈</div>
+                    <div class="case-header">
+                        <div class="case-avatar case-avatar-3">王</div>
+                        <div class="case-info">
+                            <h3 class="case-name">王同学</h3>
+                            <span class="case-grade">初二 · 男生</span>
+                        </div>
+                    </div>
+                    <div class="case-body">
+                        <div class="case-item">
+                            <span class="case-label">💪 引体向上</span>
+                            <span class="case-before">训练前：2个</span>
+                            <span class="case-arrow">→</span>
+                            <span class="case-after">训练后：<strong>13个</strong></span>
+                        </div>
+                        <div class="case-item">
+                            <span class="case-label">💨 50米跑</span>
+                            <span class="case-before">训练前：8.5秒</span>
+                            <span class="case-arrow">→</span>
+                            <span class="case-after">训练后：<strong>7.2秒</strong> <em>(-1.3秒)</em></span>
+                        </div>
+                        <div class="case-item case-summary">
+                            <span>📈 总分从 <strong>30分</strong> 提升至 <strong>52分</strong>，提分 <strong class="highlight-text">+22分</strong></span>
+                        </div>
+                    </div>
+                    <div class="case-footer">训练周期：5个月 · 每周2次</div>
+                </div>
+
+                <!-- 案例4 -->
+                <div class="case-card">
+                    <div class="case-badge">🎯 精准突破</div>
+                    <div class="case-header">
+                        <div class="case-avatar case-avatar-4">赵</div>
+                        <div class="case-info">
+                            <h3 class="case-name">赵同学</h3>
+                            <span class="case-grade">初三 · 女生</span>
+                        </div>
+                    </div>
+                    <div class="case-body">
+                        <div class="case-item">
+                            <span class="case-label">🏐 排球垫球</span>
+                            <span class="case-before">训练前：28个</span>
+                            <span class="case-arrow">→</span>
+                            <span class="case-after">训练后：<strong>44个</strong></span>
+                        </div>
+                        <div class="case-item">
+                            <span class="case-label">🤸 仰卧起坐</span>
+                            <span class="case-before">训练前：35个/分钟</span>
+                            <span class="case-arrow">→</span>
+                            <span class="case-after">训练后：<strong>52个/分钟</strong></span>
+                        </div>
+                        <div class="case-item case-summary">
+                            <span>📈 总分从 <strong>35分</strong> 提升至 <strong>58分</strong>，提分 <strong class="highlight-text">+23分</strong></span>
+                        </div>
+                    </div>
+                    <div class="case-footer">训练周期：3个月 · 每周3次</div>
+                </div>
+
+                <!-- 案例5 -->
+                <div class="case-card">
+                    <div class="case-badge">💎 蜕变之星</div>
+                    <div class="case-header">
+                        <div class="case-avatar case-avatar-5">刘</div>
+                        <div class="case-info">
+                            <h3 class="case-name">刘同学</h3>
+                            <span class="case-grade">初一 · 男生</span>
+                        </div>
+                    </div>
+                    <div class="case-body">
+                        <div class="case-item">
+                            <span class="case-label">🏀 篮球运球</span>
+                            <span class="case-before">训练前：18秒</span>
+                            <span class="case-arrow">→</span>
+                            <span class="case-after">训练后：<strong>13.5秒</strong></span>
+                        </div>
+                        <div class="case-item">
+                            <span class="case-label">🏃 1000米跑</span>
+                            <span class="case-before">训练前：5分40秒</span>
+                            <span class="case-arrow">→</span>
+                            <span class="case-after">训练后：<strong>4分15秒</strong> <em>(-85秒)</em></span>
+                        </div>
+                        <div class="case-item case-summary">
+                            <span>📈 总分从 <strong>28分</strong> 提升至 <strong>55分</strong>，提分 <strong class="highlight-text">+27分</strong></span>
+                        </div>
+                    </div>
+                    <div class="case-footer">训练周期：6个月 · 每周2次</div>
+                </div>
+            </div>
+
+            <!-- 轮播指示器 -->
+            <div class="carousel-dots" id="carouselDots"></div>
+            <button class="carousel-arrow carousel-prev" onclick="slideCarousel(-1)">‹</button>
+            <button class="carousel-arrow carousel-next" onclick="slideCarousel(1)">›</button>
+        </div>
+    </section>
+
+    <!-- ==================== 模块4.5：老带新福利 ==================== -->
+    <section class="referral-section" id="referral">
+        <div class="section-header">
+            <span class="section-tag">🎁 专属福利</span>
+            <h2 class="section-title">老带新<span class="highlight">福利</span></h2>
+            <p class="section-desc">好东西值得分享，推荐有礼</p>
+        </div>
+        <div class="referral-card">
+            <div class="referral-content">
+                <div class="referral-item">
+                    <span class="referral-icon">🎓</span>
+                    <p>老学员推荐新学员成功报名，<strong>赠1节私教体验课</strong>（价值280元）</p>
+                </div>
+                <div class="referral-divider"></div>
+                <div class="referral-item">
+                    <span class="referral-icon">🎁</span>
+                    <p>累计推荐满<strong>3位</strong>新学员，额外赠送一次<strong>教练一对一体测复评</strong></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 模块5：预约/联系方式 ==================== -->
+    <section class="appointment-section" id="appointment">
+        <div class="section-header">
+            <span class="section-tag">📋 立即行动</span>
+            <h2 class="section-title">预约<span class="highlight">免费测评</span></h2>
+            <p class="section-desc">名额有限，每周仅接待15名新学员测评</p>
+        </div>
+
+        <div class="appointment-card">
+            <form id="appointmentForm" class="appt-form" onsubmit="return submitForm(event)">
+                <div class="appt-field">
+                    <label class="appt-label">👤 学生姓名 <span class="required">*</span></label>
+                    <input type="text" class="appt-input" id="studentName" placeholder="请输入学生姓名" required>
+                </div>
+
+                <div class="appt-field">
+                    <label class="appt-label">🎒 孩子年级 <span class="required">*</span></label>
+                    <select class="appt-select" id="grade" required>
+                        <option value="">-- 请选择年级 --</option>
+                        <option value="初一">初一</option>
+                        <option value="初二">初二</option>
+                        <option value="初三">初三</option>
+                    </select>
+                </div>
+
+                <div class="appt-field">
+                    <label class="appt-label">🎯 薄弱项目</label>
+                    <div class="checkbox-group" id="weaknessGroup">
+                        <label class="checkbox-item">
+                            <input type="checkbox" name="weakness" value="耐力跑">
+                            <span class="checkbox-btn">🏃 耐力跑</span>
+                        </label>
+                        <label class="checkbox-item">
+                            <input type="checkbox" name="weakness" value="50米跑">
+                            <span class="checkbox-btn">💨 50米跑</span>
+                        </label>
+                        <label class="checkbox-item">
+                            <input type="checkbox" name="weakness" value="引体向上/仰卧起坐">
+                            <span class="checkbox-btn">💪 力量类</span>
+                        </label>
+                        <label class="checkbox-item">
+                            <input type="checkbox" name="weakness" value="球类">
+                            <span class="checkbox-btn">🏐 球类</span>
+                        </label>
+                        <label class="checkbox-item">
+                            <input type="checkbox" name="weakness" value="跳绳">
+                            <span class="checkbox-btn">🪢 跳绳</span>
+                        </label>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn-cta btn-submit">
+                    ✍️ 提交，获取免费测评
+                </button>
+            </form>
+
+            <!-- 成功提示 -->
+            <div class="submit-success" id="submitSuccess" style="display:none;">
+                <div class="success-icon">✅</div>
+                <h3 class="success-title">已收到，请添加微信领取测评结果！</h3>
+                <p class="success-desc" style="margin-bottom:16px;">发送「<strong>测评预约</strong>」即可优先安排免费测评时间。</p>
+                <div class="wechat-big-card">
+                    <div class="qr-placeholder">
+                        <img src="11.png" alt="教练微信二维码" style="width:100%;height:100%;object-fit:contain;">
+                    </div>
+                    <p class="qr-tip">扫码添加西安中考体育提分中心，领取测评结果</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 直接微信咨询 -->
+        <div class="wechat-direct">
+            <p class="wechat-direct-text" style="font-size:1.1rem; font-weight:700; margin-bottom:8px;">📲 扫码添加西安中考体育提分中心</p>
+            <div class="wechat-steps">
+                <div class="wechat-step"><span class="step-num">①</span> 长按识别下方二维码</div>
+                <div class="wechat-step"><span class="step-num">②</span> 添加西安中考体育提分中心为好友</div>
+                <div class="wechat-step"><span class="step-num">③</span> 发送「<strong>测评预约</strong>」优先安排</div>
+            </div>
+            <div class="qr-placeholder" style="margin: 16px auto;">
+                <img src="11.png" alt="西安中考体育提分中心二维码" style="width:100%;height:100%;object-fit:contain;">
+            </div>
+            <p class="qr-tip">扫码添加西安中考体育提分中心，领取测评结果</p>
+        </div>
+    </section>
+
+    <!-- ==================== 页脚 ==================== -->
+    <footer class="site-footer">
+        <div class="footer-content">
+            <p class="footer-brand">🏆 2026中考体育提分特训营</p>
+            <p class="footer-copy">© 2026 满分教练团队 · 专注中考体育提分</p>
+            <p class="footer-note">* 测算基于2026年官方评分标准精确计算，结果为当前水平预估，实际中考成绩还受考试当天状态、场地等因素影响</p>
+            <p class="footer-credit">西安中考体育提分中心 出品</p>
+        </div>
+    </footer>
+
+    <!-- 微信复制提示 Toast -->
+    <div class="toast" id="toast">✅ 微信号已复制，请打开微信粘贴添加</div>
+
+    <!-- JS -->
+    <script src="js/app.js"></script>
+</body>
+</html>

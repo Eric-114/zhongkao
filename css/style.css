@@ -1,0 +1,1302 @@
+/* ============================================================
+   VideoHub 中考体育测评预约单页 — 样式表
+   适配：移动端 H5（微信内置浏览器优先）
+   风格：运动风 · 活力橙 + 运动蓝
+   ============================================================ */
+
+/* ---------- CSS Variables ---------- */
+:root {
+    --orange: #FF6B35;
+    --orange-dark: #E55A2B;
+    --orange-light: #FF8C5A;
+    --blue: #1A73E8;
+    --blue-dark: #1557B0;
+    --blue-light: #4A90F5;
+    --dark: #0D1B2A;
+    --gray-dark: #333333;
+    --gray: #666666;
+    --gray-light: #999999;
+    --bg: #F5F7FA;
+    --white: #FFFFFF;
+    --green: #00C853;
+    --gold: #FFD700;
+    --red: #FF3D00;
+    --shadow: 0 4px 20px rgba(0,0,0,0.08);
+    --shadow-lg: 0 8px 40px rgba(0,0,0,0.12);
+    --radius: 16px;
+    --radius-sm: 10px;
+    --font: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", "Microsoft YaHei", sans-serif;
+    --max-width: 750px;
+}
+
+/* ---------- Reset & Base ---------- */
+*, *::before, *::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 16px;
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+    -webkit-tap-highlight-color: transparent;
+}
+
+body {
+    font-family: var(--font);
+    color: var(--gray-dark);
+    background: var(--bg);
+    line-height: 1.6;
+    overflow-x: hidden;
+    max-width: var(--max-width);
+    margin: 0 auto;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+/* ---------- Utility ---------- */
+.highlight {
+    color: var(--orange);
+}
+
+.highlight-text {
+    color: var(--orange);
+    font-size: 1.1em;
+}
+
+.btn-cta {
+    display: inline-block;
+    background: linear-gradient(135deg, var(--orange), var(--orange-dark));
+    color: var(--white);
+    font-size: 1.1rem;
+    font-weight: 700;
+    padding: 16px 40px;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    box-shadow: 0 6px 24px rgba(255, 107, 53, 0.4);
+    transition: all 0.3s ease;
+    text-align: center;
+    letter-spacing: 1px;
+    -webkit-appearance: none;
+    white-space: nowrap;
+}
+
+.btn-cta:active {
+    transform: scale(0.96);
+    box-shadow: 0 4px 16px rgba(255, 107, 53, 0.3);
+}
+
+/* ---------- Section Common ---------- */
+.section-header {
+    text-align: center;
+    padding: 0 20px;
+    margin-bottom: 32px;
+}
+
+.section-tag {
+    display: inline-block;
+    background: rgba(26, 115, 232, 0.1);
+    color: var(--blue);
+    font-size: 0.85rem;
+    font-weight: 600;
+    padding: 6px 16px;
+    border-radius: 20px;
+    margin-bottom: 12px;
+}
+
+.section-title {
+    font-size: 1.8rem;
+    font-weight: 800;
+    color: var(--dark);
+    margin-bottom: 8px;
+    line-height: 1.3;
+}
+
+.section-desc {
+    font-size: 0.95rem;
+    color: var(--gray);
+}
+
+/* ==================== 1. Hero Banner ==================== */
+.hero-banner {
+    position: relative;
+    background:
+        /* 跑道虚线纹理 */
+        repeating-linear-gradient(
+            0deg,
+            transparent,
+            transparent 38px,
+            rgba(255,255,255,0.025) 38px,
+            rgba(255,255,255,0.025) 40px
+        ),
+        /* 深色运动风渐变 */
+        linear-gradient(165deg, #0A1628 0%, #111F33 35%, #0E2640 70%, #0A1C30 100%);
+    color: var(--white);
+    text-align: center;
+    padding: 48px 24px 80px;
+    overflow: hidden;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background:
+        /* 斜向场地标线暗示 */
+        repeating-linear-gradient(
+            135deg,
+            transparent,
+            transparent 90px,
+            rgba(255,255,255,0.012) 90px,
+            rgba(255,255,255,0.012) 91px
+        ),
+        /* 对角线 */
+        repeating-linear-gradient(
+            45deg,
+            transparent,
+            transparent 120px,
+            rgba(255,255,255,0.008) 120px,
+            rgba(255,255,255,0.008) 121px
+        ),
+        radial-gradient(ellipse at 15% 25%, rgba(255,107,53,0.10) 0%, transparent 55%),
+        radial-gradient(ellipse at 85% 75%, rgba(26,115,232,0.09) 0%, transparent 55%);
+    pointer-events: none;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+}
+
+.hero-badge {
+    display: inline-block;
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    font-size: 0.85rem;
+    font-weight: 600;
+    padding: 6px 18px;
+    border-radius: 20px;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+}
+
+.hero-title {
+    font-size: 2.2rem;
+    font-weight: 900;
+    line-height: 1.3;
+    margin-bottom: 12px;
+    text-shadow: 0 2px 10px rgba(0,0,0,0.3);
+}
+
+.hero-subtitle {
+    font-size: 1rem;
+    color: rgba(255,255,255,0.8);
+    margin-bottom: 28px;
+    letter-spacing: 1px;
+}
+
+.hero-stats {
+    display: flex;
+    justify-content: center;
+    gap: 28px;
+    margin-bottom: 32px;
+    flex-wrap: wrap;
+}
+
+.hero-stat-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.hero-stat-num {
+    font-size: 1.6rem;
+    font-weight: 900;
+    color: var(--gold);
+    text-shadow: 0 0 20px rgba(255,215,0,0.3);
+}
+
+.hero-stat-label {
+    font-size: 0.8rem;
+    color: rgba(255,255,255,0.7);
+    margin-top: 2px;
+}
+
+.hero-cta {
+    font-size: 1.15rem;
+    padding: 18px 48px;
+    animation: pulse 2s ease-in-out infinite;
+}
+
+@keyframes pulse {
+    0%, 100% { box-shadow: 0 6px 24px rgba(255, 107, 53, 0.4); }
+    50% { box-shadow: 0 6px 40px rgba(255, 107, 53, 0.7); }
+}
+
+.hero-wave {
+    position: absolute;
+    bottom: -1px;
+    left: 0;
+    right: 0;
+    height: 60px;
+    z-index: 3;
+}
+
+.hero-wave svg {
+    width: 100%;
+    height: 100%;
+}
+
+/* ==================== 2. Coach Section ==================== */
+.coach-section {
+    padding: 48px 16px;
+    background: var(--white);
+}
+
+.coach-cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-bottom: 32px;
+    padding: 0 4px;
+}
+
+.coach-card {
+    background: var(--white);
+    border: 1px solid rgba(0,0,0,0.06);
+    border-radius: var(--radius);
+    padding: 24px 16px;
+    text-align: center;
+    box-shadow: var(--shadow);
+    transition: transform 0.3s ease;
+}
+
+.coach-card:active {
+    transform: translateY(-2px);
+}
+
+.coach-avatar {
+    width: 72px;
+    height: 72px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.8rem;
+    font-weight: 900;
+    color: var(--white);
+    margin: 0 auto 12px;
+}
+
+.coach-avatar-principal {
+    background: linear-gradient(135deg, var(--blue), var(--blue-dark));
+}
+
+.coach-avatar-head {
+    background: linear-gradient(135deg, var(--orange), var(--orange-dark));
+}
+
+.coach-name {
+    font-size: 1.2rem;
+    font-weight: 800;
+    color: var(--dark);
+    margin-bottom: 4px;
+}
+
+.coach-role {
+    font-size: 0.82rem;
+    color: var(--gray);
+    margin-bottom: 14px;
+}
+
+.coach-features li {
+    font-size: 0.82rem;
+    color: var(--gray-dark);
+    text-align: left;
+    padding: 5px 0;
+    padding-left: 16px;
+    position: relative;
+}
+
+.coach-features li::before {
+    content: '✓';
+    position: absolute;
+    left: 0;
+    color: var(--green);
+    font-weight: 700;
+}
+
+/* Data Cards */
+.data-cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    padding: 0 4px;
+}
+
+.data-card {
+    background: var(--bg);
+    border-radius: var(--radius-sm);
+    padding: 20px 14px;
+    text-align: center;
+    box-shadow: var(--shadow);
+    transition: transform 0.3s ease;
+}
+
+.data-card:active {
+    transform: translateY(-2px);
+}
+
+.data-card-accent {
+    background: linear-gradient(135deg, #FFF3E0, #FFE0B2);
+    border: 2px solid var(--orange-light);
+}
+
+.data-card-icon {
+    font-size: 1.6rem;
+    margin-bottom: 6px;
+}
+
+.data-card-value {
+    font-size: 1.8rem;
+    font-weight: 900;
+    color: var(--dark);
+    line-height: 1;
+}
+
+.data-unit {
+    font-size: 1rem;
+    color: var(--gray);
+}
+
+.data-card-label {
+    font-size: 0.8rem;
+    color: var(--gray);
+    margin-top: 4px;
+}
+
+/* ==================== 3. Calculator Section ==================== */
+.calculator-section {
+    padding: 48px 16px;
+    background: var(--bg);
+}
+
+.calculator-card {
+    background: var(--white);
+    border-radius: var(--radius);
+    padding: 24px 18px;
+    box-shadow: var(--shadow-lg);
+}
+
+.calc-form {
+    /* form container */
+}
+
+.calc-section-title {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--blue);
+    margin: 20px 0 12px;
+    padding-left: 4px;
+    border-left: 4px solid var(--orange);
+}
+
+.calc-section-title:first-of-type {
+    margin-top: 8px;
+}
+
+.calc-row {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 8px;
+}
+
+.calc-field {
+    flex: 1;
+    min-width: 120px;
+}
+
+.calc-label {
+    display: block;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--gray-dark);
+    margin-bottom: 6px;
+}
+
+.calc-input {
+    width: 100%;
+    height: 46px;
+    padding: 0 14px;
+    font-size: 1rem;
+    border: 2px solid #E0E4EA;
+    border-radius: var(--radius-sm);
+    background: var(--bg);
+    color: var(--dark);
+    transition: border-color 0.3s ease;
+    -webkit-appearance: none;
+    font-family: var(--font);
+}
+
+.calc-input:focus {
+    outline: none;
+    border-color: var(--blue);
+    background: var(--white);
+}
+
+.calc-select {
+    width: 100%;
+    height: 46px;
+    padding: 0 14px;
+    font-size: 1rem;
+    border: 2px solid #E0E4EA;
+    border-radius: var(--radius-sm);
+    background: var(--bg);
+    color: var(--dark);
+    -webkit-appearance: none;
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath fill='%23666' d='M1.41 0L6 4.58 10.59 0 12 1.41l-6 6-6-6z'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 14px center;
+    padding-right: 36px;
+    font-family: var(--font);
+}
+
+.calc-time-inputs {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.calc-time {
+    width: 60px;
+    text-align: center;
+    padding: 0 8px;
+}
+
+.time-sep {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: var(--gray-dark);
+}
+
+/* Radio Group */
+.radio-group {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.radio-item {
+    flex: 1;
+    min-width: 80px;
+}
+
+.radio-item-sm {
+    flex: 0.5;
+    min-width: 70px;
+}
+
+.radio-item input {
+    display: none;
+}
+
+.radio-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 46px;
+    border: 2px solid #E0E4EA;
+    border-radius: var(--radius-sm);
+    background: var(--bg);
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--gray);
+    cursor: pointer;
+    transition: all 0.3s ease;
+    user-select: none;
+    white-space: nowrap;
+    padding: 0 8px;
+}
+
+.radio-item input:checked + .radio-btn {
+    border-color: var(--blue);
+    background: rgba(26, 115, 232, 0.08);
+    color: var(--blue);
+}
+
+/* 项目选择 radio 组之间留间距 */
+.calc-event-radios {
+    margin-bottom: 10px;
+}
+
+/* Calc Button */
+.btn-calc {
+    display: block;
+    width: 100%;
+    margin-top: 24px;
+    font-size: 1.15rem;
+    padding: 18px;
+}
+
+/* Result */
+.calc-result {
+    margin-top: 24px;
+    padding: 20px;
+    background: linear-gradient(135deg, #F0F7FF, #FFF8F0);
+    border-radius: var(--radius);
+    border: 2px solid rgba(26, 115, 232, 0.15);
+}
+
+.result-header {
+    font-size: 1.1rem;
+    font-weight: 800;
+    color: var(--dark);
+    margin-bottom: 16px;
+    text-align: center;
+}
+
+.result-row {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.result-item {
+    flex: 1;
+    text-align: center;
+    padding: 16px 10px;
+    border-radius: var(--radius-sm);
+}
+
+.result-estimate {
+    background: linear-gradient(135deg, var(--blue), var(--blue-dark));
+    color: var(--white);
+}
+
+.result-room {
+    background: linear-gradient(135deg, var(--orange), var(--orange-dark));
+    color: var(--white);
+}
+
+.result-label {
+    display: block;
+    font-size: 0.85rem;
+    opacity: 0.9;
+    margin-bottom: 6px;
+}
+
+.result-value {
+    display: block;
+    font-size: 2.2rem;
+    font-weight: 900;
+    line-height: 1;
+}
+
+.result-unit {
+    font-size: 0.8rem;
+    opacity: 0.8;
+}
+
+.result-detail {
+    margin-bottom: 16px;
+}
+
+.result-detail-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 0;
+    border-bottom: 1px dashed rgba(0,0,0,0.08);
+    font-size: 0.9rem;
+}
+
+.result-detail-item:last-child {
+    border-bottom: none;
+}
+
+.result-detail-name {
+    color: var(--gray-dark);
+    font-weight: 600;
+}
+
+.result-detail-score {
+    color: var(--blue);
+    font-weight: 800;
+}
+
+.result-detail-score.low {
+    color: var(--red);
+}
+
+.result-advice {
+    background: rgba(255, 107, 53, 0.08);
+    padding: 14px;
+    border-radius: var(--radius-sm);
+    font-size: 0.9rem;
+    color: var(--orange-dark);
+    margin-bottom: 16px;
+    line-height: 1.6;
+    border-left: 4px solid var(--orange);
+}
+
+.btn-result-cta {
+    display: block;
+    width: 100%;
+    margin-top: 8px;
+}
+
+/* ==================== 4. Cases Section ==================== */
+.cases-section {
+    padding: 48px 16px;
+    background: var(--white);
+}
+
+.carousel-container {
+    position: relative;
+    overflow: hidden;
+    padding: 0 4px;
+}
+
+.carousel-track {
+    display: flex;
+    gap: 16px;
+    transition: transform 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    will-change: transform;
+}
+
+.case-card {
+    min-width: calc(100% - 8px);
+    flex-shrink: 0;
+    background: var(--white);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-lg);
+    overflow: hidden;
+    border: 1px solid rgba(0,0,0,0.06);
+}
+
+.case-badge {
+    background: linear-gradient(135deg, var(--orange), var(--orange-dark));
+    color: var(--white);
+    font-size: 0.8rem;
+    font-weight: 700;
+    padding: 8px 14px;
+    text-align: center;
+    letter-spacing: 1px;
+}
+
+.case-header {
+    display: flex;
+    align-items: center;
+    padding: 18px 18px 12px;
+    gap: 14px;
+}
+
+.case-avatar {
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.3rem;
+    font-weight: 900;
+    color: var(--white);
+    flex-shrink: 0;
+}
+
+.case-avatar-1 { background: linear-gradient(135deg, #FF6B6B, #EE5A24); }
+.case-avatar-2 { background: linear-gradient(135deg, #6C5CE7, #A29BFE); }
+.case-avatar-3 { background: linear-gradient(135deg, #00B894, #55EFC4); }
+.case-avatar-4 { background: linear-gradient(135deg, #FDCB6E, #F39C12); }
+.case-avatar-5 { background: linear-gradient(135deg, #0984E3, #74B9FF); }
+
+.case-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.case-name {
+    font-size: 1.05rem;
+    font-weight: 800;
+    color: var(--dark);
+}
+
+.case-grade {
+    font-size: 0.82rem;
+    color: var(--gray);
+    margin-top: 2px;
+}
+
+.case-body {
+    padding: 0 18px 14px;
+}
+
+.case-item {
+    padding: 10px 0;
+    border-bottom: 1px dashed rgba(0,0,0,0.06);
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+.case-item:last-child {
+    border-bottom: none;
+}
+
+.case-label {
+    display: block;
+    font-weight: 700;
+    color: var(--blue);
+    margin-bottom: 4px;
+}
+
+.case-before {
+    color: var(--gray-light);
+}
+
+.case-arrow {
+    margin: 0 6px;
+    color: var(--orange);
+    font-weight: 700;
+}
+
+.case-after {
+    color: var(--dark);
+}
+
+.case-after strong {
+    color: var(--green);
+    font-size: 1.05em;
+}
+
+.case-after em {
+    font-style: normal;
+    font-weight: 700;
+    color: var(--orange);
+}
+
+.case-summary {
+    background: rgba(255, 215, 0, 0.12);
+    padding: 10px;
+    border-radius: 8px;
+    margin-top: 8px;
+    font-size: 0.92rem;
+    text-align: center;
+    border-bottom: none !important;
+}
+
+.case-footer {
+    padding: 12px 18px;
+    background: var(--bg);
+    font-size: 0.82rem;
+    color: var(--gray);
+    text-align: center;
+    border-top: 1px solid rgba(0,0,0,0.04);
+}
+
+/* Carousel Controls */
+.carousel-dots {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 20px;
+}
+
+.carousel-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #D0D5DD;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.carousel-dot.active {
+    background: var(--orange);
+    width: 28px;
+    border-radius: 6px;
+}
+
+.carousel-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: var(--white);
+    border: 2px solid rgba(0,0,0,0.1);
+    font-size: 1.4rem;
+    color: var(--gray-dark);
+    cursor: pointer;
+    box-shadow: var(--shadow);
+    z-index: 5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+    -webkit-tap-highlight-color: transparent;
+}
+
+.carousel-arrow:active {
+    background: var(--bg);
+}
+
+.carousel-prev { left: 0; }
+.carousel-next { right: 0; }
+
+/* ==================== 5. Appointment Section ==================== */
+.appointment-section {
+    padding: 48px 16px;
+    background: var(--bg);
+}
+
+.appointment-card {
+    background: var(--white);
+    border-radius: var(--radius);
+    padding: 28px 18px;
+    box-shadow: var(--shadow-lg);
+    border: 2px solid rgba(255, 107, 53, 0.1);
+}
+
+.appt-form {
+    /* container */
+}
+
+.appt-field {
+    margin-bottom: 18px;
+}
+
+.appt-label {
+    display: block;
+    font-size: 0.92rem;
+    font-weight: 700;
+    color: var(--dark);
+    margin-bottom: 8px;
+}
+
+.required {
+    color: var(--red);
+}
+
+.appt-input {
+    width: 100%;
+    height: 50px;
+    padding: 0 16px;
+    font-size: 1rem;
+    border: 2px solid #E0E4EA;
+    border-radius: var(--radius-sm);
+    background: var(--bg);
+    color: var(--dark);
+    transition: border-color 0.3s ease;
+    -webkit-appearance: none;
+    font-family: var(--font);
+}
+
+.appt-input:focus {
+    outline: none;
+    border-color: var(--orange);
+    background: var(--white);
+}
+
+.appt-select {
+    width: 100%;
+    height: 50px;
+    padding: 0 16px;
+    font-size: 1rem;
+    border: 2px solid #E0E4EA;
+    border-radius: var(--radius-sm);
+    background: var(--bg);
+    color: var(--dark);
+    -webkit-appearance: none;
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath fill='%23666' d='M1.41 0L6 4.58 10.59 0 12 1.41l-6 6-6-6z'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 14px center;
+    padding-right: 36px;
+    font-family: var(--font);
+}
+
+/* Checkbox Group */
+.checkbox-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.checkbox-item input {
+    display: none;
+}
+
+.checkbox-btn {
+    display: inline-flex;
+    align-items: center;
+    height: 40px;
+    padding: 0 14px;
+    border: 2px solid #E0E4EA;
+    border-radius: 20px;
+    background: var(--bg);
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--gray);
+    cursor: pointer;
+    transition: all 0.3s ease;
+    user-select: none;
+    white-space: nowrap;
+}
+
+.checkbox-item input:checked + .checkbox-btn {
+    border-color: var(--orange);
+    background: rgba(255, 107, 53, 0.08);
+    color: var(--orange);
+}
+
+/* Submit Button */
+.btn-submit {
+    display: block;
+    width: 100%;
+    margin-top: 10px;
+    font-size: 1.2rem;
+    padding: 18px;
+}
+
+/* Success */
+.submit-success {
+    text-align: center;
+    padding: 20px 0;
+}
+
+.success-icon {
+    font-size: 3.5rem;
+    margin-bottom: 12px;
+}
+
+.success-title {
+    font-size: 1.4rem;
+    font-weight: 800;
+    color: var(--green);
+    margin-bottom: 10px;
+}
+
+.success-desc {
+    font-size: 0.95rem;
+    color: var(--gray-dark);
+    line-height: 1.6;
+    margin-bottom: 16px;
+}
+
+.success-tip {
+    font-size: 0.9rem;
+    color: var(--gray);
+    margin-bottom: 12px;
+}
+
+.btn-wechat {
+    background: linear-gradient(135deg, #07C160, #06AD56) !important;
+    box-shadow: 0 6px 24px rgba(7, 193, 96, 0.4) !important;
+    display: inline-block;
+}
+
+.wechat-id {
+    margin-top: 10px;
+    font-size: 0.9rem;
+    color: var(--gray);
+    font-weight: 600;
+}
+
+/* WeChat Direct */
+.wechat-direct {
+    margin-top: 28px;
+    text-align: center;
+    padding: 24px 16px;
+    background: linear-gradient(135deg, #F0FFF4, #E8F8EE);
+    border-radius: var(--radius);
+    border: 2px solid rgba(7, 193, 96, 0.2);
+}
+
+.wechat-direct-text {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--dark);
+    margin-bottom: 14px;
+}
+
+.btn-wechat-large {
+    background: linear-gradient(135deg, #07C160, #06AD56) !important;
+    box-shadow: 0 6px 24px rgba(7, 193, 96, 0.4) !important;
+    font-size: 1.1rem;
+    padding: 16px 32px;
+    margin-bottom: 10px;
+}
+
+.wechat-direct-id {
+    font-size: 0.9rem;
+    color: var(--gray);
+    font-weight: 600;
+}
+
+/* WeChat Big Card (成功提示区) */
+.wechat-big-card {
+    background: linear-gradient(135deg, #F0FFF4, #E8F8EE);
+    border-radius: var(--radius);
+    padding: 24px 16px;
+    border: 2px solid rgba(7, 193, 96, 0.3);
+}
+
+.wechat-big-label {
+    font-size: 0.95rem;
+    color: var(--gray);
+    margin-bottom: 8px;
+}
+
+.wechat-big-id {
+    font-size: 1.6rem;
+    font-weight: 900;
+    color: #07C160;
+    letter-spacing: 2px;
+    margin-bottom: 16px;
+    word-break: break-all;
+}
+
+/* WeChat 添加步骤 */
+.wechat-steps {
+    text-align: left;
+    padding: 12px 8px;
+    margin-bottom: 8px;
+}
+
+.wechat-step {
+    font-size: 0.95rem;
+    color: var(--gray-dark);
+    padding: 6px 0;
+    line-height: 1.6;
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+}
+
+.step-num {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 24px;
+    height: 24px;
+    min-width: 24px;
+    background: linear-gradient(135deg, #07C160, #06AD56);
+    color: #fff;
+    border-radius: 50%;
+    font-size: 0.8rem;
+    font-weight: 700;
+}
+
+/* ==================== Footer ==================== */
+.site-footer {
+    background: var(--dark);
+    color: rgba(255,255,255,0.7);
+    text-align: center;
+    padding: 28px 20px;
+}
+
+.footer-brand {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--white);
+    margin-bottom: 6px;
+}
+
+.footer-copy {
+    font-size: 0.82rem;
+    margin-bottom: 8px;
+}
+
+.footer-note {
+    font-size: 0.75rem;
+    opacity: 0.6;
+}
+
+.footer-credit {
+    font-size: 0.72rem;
+    color: rgba(255,255,255,0.35);
+    margin-top: 6px;
+    letter-spacing: 1px;
+}
+
+/* ==================== QR Placeholder ==================== */
+.qr-placeholder {
+    width: 200px;
+    height: 200px;
+    margin: 0 auto;
+    background: var(--white);
+    border: 1px solid #E8ECF0;
+    border-radius: var(--radius-sm);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    padding: 8px;
+}
+
+.qr-placeholder img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.qr-placeholder-text {
+    text-align: center;
+    font-size: 0.95rem;
+    color: var(--gray-light);
+    line-height: 1.6;
+}
+
+.qr-placeholder-text small {
+    font-size: 0.8rem;
+    color: var(--gray-light);
+}
+
+.qr-tip {
+    margin-top: 10px;
+    font-size: 0.9rem;
+    color: var(--gray);
+    font-weight: 600;
+    text-align: center;
+}
+
+/* ==================== Referral Section ==================== */
+.referral-section {
+    padding: 40px 20px;
+}
+
+.referral-card {
+    background: linear-gradient(135deg, #FFF8F0, #FFF3E6);
+    border-radius: var(--radius);
+    padding: 28px 20px;
+    border: 2px solid rgba(255, 107, 53, 0.15);
+    box-shadow: var(--shadow);
+}
+
+.referral-content {
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.referral-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 8px 0;
+    font-size: 0.95rem;
+    color: var(--gray-dark);
+    line-height: 1.7;
+}
+
+.referral-item p {
+    flex: 1;
+}
+
+.referral-icon {
+    font-size: 1.5rem;
+    flex-shrink: 0;
+    margin-top: 2px;
+}
+
+.referral-divider {
+    height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(255, 107, 53, 0.2), transparent);
+    margin: 12px 0;
+}
+
+/* ==================== Toast ==================== */
+.toast {
+    position: fixed;
+    bottom: 80px;
+    left: 50%;
+    transform: translateX(-50%) translateY(100px);
+    background: var(--dark);
+    color: var(--white);
+    font-size: 0.95rem;
+    padding: 14px 28px;
+    border-radius: 50px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.3);
+    z-index: 9999;
+    opacity: 0;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    white-space: nowrap;
+    pointer-events: none;
+}
+
+.toast.show {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+}
+
+/* ==================== Responsive Fine-Tuning ==================== */
+
+/* 小屏手机 (≤374px) */
+@media screen and (max-width: 374px) {
+    .hero-title { font-size: 1.8rem; }
+    .hero-stats { gap: 12px; }
+    .hero-stat-num { font-size: 1.3rem; }
+    .coach-cards { grid-template-columns: 1fr; }
+    .data-cards { grid-template-columns: 1fr 1fr; }
+    .section-title { font-size: 1.5rem; }
+    .case-card { min-width: 100%; }
+    .calculator-card { padding: 16px 10px; }
+    .calc-input { height: 42px; font-size: 0.95rem; }
+    .radio-btn { height: 40px; font-size: 0.85rem; }
+    .result-value { font-size: 1.6rem; }
+    .calc-time { width: 50px; }
+    .wechat-big-id { font-size: 1.3rem; }
+}
+
+/* 中屏手机 (375-428px，iPhone 6/7/8/12/13 mini) */
+@media screen and (min-width: 375px) and (max-width: 428px) {
+    .calculator-card { padding: 20px 14px; }
+    .result-value { font-size: 1.9rem; }
+}
+
+/* 平板及以上 (≥600px) */
+@media screen and (min-width: 600px) {
+    .coach-cards { grid-template-columns: 1fr 1fr; }
+    .data-cards { grid-template-columns: repeat(4, 1fr); }
+    .calculator-card { padding: 32px 28px; }
+    .hero-title { font-size: 2.6rem; }
+    .case-card { min-width: 320px; }
+}
+
+/* iOS input fix */
+input, select, textarea, button {
+    font-size: 16px !important; /* prevent iOS zoom */
+}
+
+/* WeChat browser fixes */
+@supports (-webkit-overflow-scrolling: touch) {
+    .hero-overlay {
+        -webkit-backdrop-filter: blur(10px);
+    }
+}
+
+/* Touch-friendly for all interactive elements */
+button, .btn-cta, .radio-btn, .checkbox-btn, .carousel-dot, .carousel-arrow {
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+    touch-action: manipulation;
+}
